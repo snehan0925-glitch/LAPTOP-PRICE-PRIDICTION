@@ -1,0 +1,13 @@
+id,name,brand,price,color,size,storage,ram,processor
+1,HP Pavilion 15,HP,55000,Silver,15.6,512GB,16GB,Intel Core i5
+2,Dell Inspiron 14,Dell,45000,Black,14.0,256GB,8GB,Intel Core i3
+3,Lenovo IdeaPad Slim 3,Lenovo,40000,Grey,15.6,512GB,8GB,Ryzen 5
+4,MacBook Air M1,Apple,82000,Space Grey,13.3,256GB,8GB,Apple M1
+5,Asus VivoBook 14,Asus,35000,Silver,14.0,512GB,8GB,Intel Core i3
+6,Acer Aspire 5,Acer,48000,Blue,15.6,512GB,16GB,Intel Core i5
+7,HP Envy x360,HP,78000,Silver,13.3,512GB,16GB,Ryzen 7
+8,Dell Vostro 15,Dell,52000,Black,15.6,512GB,8GB,Intel Core i5
+9,Lenovo ThinkPad E14,Lenovo,65000,Black,14.0,512GB,16GB,Intel Core i5
+10,Asus TUF Gaming F15,Asus,62000,Black,15.6,512GB,16GB,Intel Core i5
+11,Acer Swift Go 14,Acer,58000,Silver,14.0,512GB,16GB,Intel Core i5
+12,HP 15s,HP,38000,Silver,15.6,512GB,8GB,Ryzen 3

@@ -1,0 +1,309 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fc;
+    color: #172554;
+}
+
+/* Navbar */
+
+header {
+    background: #101b38;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #60a5fa;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+/* Hero Section */
+
+.hero {
+    min-height: 430px;
+    padding: 70px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(120deg, #101b38, #2455a5);
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.tag {
+    color: #60a5fa;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin: 22px 0;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #60a5fa;
+}
+
+.hero p {
+    line-height: 1.8;
+    color: #dbeafe;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 25px;
+    background: #3b82f6;
+    padding: 15px 25px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+}
+
+.hero-btn:hover {
+    background: #1d4ed8;
+}
+
+.laptop-icon {
+    font-size: 130px;
+}
+
+/* Prediction Section */
+
+.predict-section {
+    padding: 65px 7%;
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.heading span {
+    color: #2563eb;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.heading h2 {
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.heading p {
+    color: #64748b;
+}
+
+/* Form */
+
+form {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px #00000012;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.field label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.field input,
+.field select {
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+    font-size: 14px;
+    color: #334155;
+    width: 100%;
+}
+
+.field input:focus,
+.field select:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* Button */
+
+button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 30px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* Result */
+
+.result {
+    max-width: 950px;
+    margin: 25px auto 0;
+    padding: 30px;
+    text-align: center;
+    background: #eff6ff;
+    border-radius: 12px;
+}
+
+.result h1 {
+    font-size: 36px;
+    color: #2563eb;
+    margin: 15px;
+}
+
+.result p {
+    color: #64748b;
+}
+
+.hidden {
+    display: none;
+}
+
+/* About Section */
+
+.about {
+    text-align: center;
+    padding: 65px 8%;
+    background: #eaf1ff;
+}
+
+.about h2 {
+    font-size: 30px;
+}
+
+.about > p {
+    max-width: 650px;
+    margin: 20px auto 35px;
+    line-height: 1.8;
+    color: #64748b;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.features div {
+    background: white;
+    padding: 28px 15px;
+    border-radius: 12px;
+    font-size: 30px;
+}
+
+.features h3 {
+    font-size: 18px;
+    margin: 15px;
+}
+
+.features p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* Footer */
+
+footer {
+    background: #101b38;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+/* Mobile Responsive */
+
+@media(max-width: 650px) {
+
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        gap: 17px;
+    }
+
+    .hero {
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .laptop-icon {
+        display: none;
+    }
+
+    .form-grid,
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        padding: 22px;
+    }
+}

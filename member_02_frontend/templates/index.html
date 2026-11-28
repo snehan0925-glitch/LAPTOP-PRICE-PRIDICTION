@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laptop Price Prediction</title>
+
+<link rel="stylesheet" href="/static/css/style.css">
+<meta name="description" content="Estimate laptop prices and discover laptop recommendations based on your budget.">
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<header>
+    <div class="logo">
+        💻 Laptop<span>Predict</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#predict">Predict Price</a>
+        <a href="#recommend">Recommendations</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="tag">
+            SMART LAPTOP PRICE ESTIMATOR
+        </span>
+
+        <h1>
+            Predict Your Laptop's
+            <span>Price</span>
+        </h1>
+
+        <p>
+            Discover the estimated value of your laptop
+            based on its specifications.
+        </p>
+
+        <a href="#predict" class="hero-btn">
+            Get Started →
+        </a>
+
+    </div>
+
+    <div class="laptop-icon">
+        💻
+    </div>
+
+</section>
+
+<!-- Prediction Form -->
+
+<section class="predict-section" id="predict">
+
+    <div class="heading">
+
+        <span>LAPTOP PRICE PREDICTION</span>
+
+        <h2>Enter Laptop Details</h2>
+
+        <p>
+            Fill in your laptop specifications below.
+        </p>
+
+    </div>
+
+    <form id="predictionForm">
+
+        <div class="form-grid">
+
+            <div class="field">
+                <label>Company</label>
+                <select id="company">
+                    <option>HP</option>
+                    <option>Dell</option>
+                    <option>Lenovo</option>
+                    <option>Asus</option>
+                    <option>Acer</option>
+                    <option>Apple</option>
+                    <option>MSI</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Product Type</label>
+                <select id="type">
+                    <option>Notebook</option>
+                    <option>Gaming</option>
+                    <option>Ultrabook</option>
+                    <option>Workstation</option>
+                    <option>2 in 1 Convertible</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Processor</label>
+                <select id="cpu">
+                    <option>Intel Core i3</option>
+                    <option>Intel Core i5</option>
+                    <option>Intel Core i7</option>
+                    <option>Intel Core i9</option>
+                    <option>AMD Ryzen 5</option>
+                    <option>AMD Ryzen 7</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>RAM</label>
+                <select id="ram">
+                    <option>4 GB</option>
+                    <option selected>8 GB</option>
+                    <option>16 GB</option>
+                    <option>32 GB</option>
+                    <option>64 GB</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Storage</label>
+                <select id="memory">
+                    <option>256 GB SSD</option>
+                    <option selected>512 GB SSD</option>
+                    <option>1 TB SSD</option>
+                    <option>1 TB HDD</option>
+                    <option>2 TB HDD</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Screen Size</label>
+                <select id="inches">
+                    <option>13.3</option>
+                    <option>14</option>
+                    <option selected>15.6</option>
+                    <option>16</option>
+                    <option>17.3</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Graphics</label>
+                <select id="gpu">
+                    <option>Intel</option>
+                    <option>NVIDIA</option>
+                    <option>AMD</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Operating System</label>
+                <select id="os">
+                    <option>Windows 11</option>
+                    <option>Windows 10</option>
+                    <option>macOS</option>
+                    <option>Linux</option>
+                    <option>No OS</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Weight (kg)</label>
+                <input
+                    type="number"
+                    id="weight"
+                    value="1.8"
+                    min="0.5"
+                    step="0.1"
+                    required
+                >
+            </div>
+
+            <div class="field">
+                <label>Screen Resolution</label>
+                <select id="resolution">
+                    <option>1366x768</option>
+                    <option selected>1920x1080</option>
+                    <option>2560x1440</option>
+                    <option>3840x2160</option>
+                </select>
+            </div>
+
+        </div>
+
+        <button type="submit">
+            ✨ Predict Laptop Price
+        </button>
+
+    </form>
+
+    <!-- Prediction Result -->
+
+    <div id="result" class="result hidden">
+
+        <h3>Estimated Laptop Price</h3>
+
+        <h1 id="price"></h1>
+
+        <p id="resultNote"></p>
+
+    </div>
+
+</section>
+
+
+<section class="predict-section" id="recommend">
+  <div class="heading">
+    <span>SMART LAPTOP FINDER</span>
+    <h2>Find Laptops Within Your Budget</h2>
+    <p>Filter the available catalogue by budget, RAM, storage and brand.</p>
+  </div>
+  <form id="recommendForm">
+    <div class="form-grid">
+      <div class="field"><label for="budget">Maximum Budget (₹)</label><input id="budget" type="number" min="1" value="60000" required></div>
+      <div class="field"><label for="recBrand">Brand</label><select id="recBrand"><option value="">Any brand</option><option>HP</option><option>Dell</option><option>Lenovo</option><option>Asus</option><option>Acer</option><option>Apple</option></select></div>
+      <div class="field"><label for="recRam">Minimum RAM</label><select id="recRam"><option value="">Any</option><option value="8">8 GB</option><option value="16">16 GB</option><option value="32">32 GB</option></select></div>
+      <div class="field"><label for="recStorage">Storage</label><select id="recStorage"><option value="">Any</option><option>256GB</option><option>512GB</option><option>1TB</option></select></div>
+    </div>
+    <button type="submit">Find Recommended Laptops</button>
+  </form>
+  <div id="recommendResults" class="result hidden" aria-live="polite"></div>
+</section>
+
+<!-- About Section -->
+
+<section class="about" id="about">
+
+    <h2>About Our Project</h2>
+
+    <p>
+        Laptop Price Prediction is a project designed
+        to estimate laptop prices based on hardware
+        specifications using Machine Learning technology.
+    </p>
+
+    <div class="features">
+
+        <div>
+            💻
+            <h3>Easy Selection</h3>
+            <p>Select laptop specifications easily.</p>
+        </div>
+
+        <div>
+            ⚡
+            <h3>Fast Results</h3>
+            <p>Get quick estimated price results.</p>
+        </div>
+
+        <div>
+            🎯
+            <h3>Smart Prediction</h3>
+            <p>Predictions are generated by the trained regression model.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+    © 2026 LaptopPredict | All Rights Reserved
+</footer>
+
+<script src="/static/js/app.js" defer></script>
+
+</body>
+</html>
